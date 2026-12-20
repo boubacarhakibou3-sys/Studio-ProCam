@@ -1,0 +1,11 @@
+{
+  "name": "Remix ProCam Studio",
+  "description": "Application de caméra professionnelle fusionnant l\u0027expérience photo native iOS et les contrôles cinéma manuels de Blackmagic Camera.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

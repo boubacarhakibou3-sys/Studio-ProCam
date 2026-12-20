@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>CFBundleDisplayName</key>
+  <string>ProCam Studio</string>
+  <key>FLTEnableImpeller</key>
+  <true/>
+  <key>NSCameraUsageDescription</key>
+  <string>ProCam Studio accède aux capteurs photo et vidéo pour la capture manuelle professionnelle.</string>
+  <key>NSMicrophoneUsageDescription</key>
+  <string>ProCam Studio enregistre l'audio stéréo et calcule les VU-mètres dBFS en temps réel.</string>
+  <key>NSPhotoLibraryAddUsageDescription</key>
+  <string>ProCam Studio exporte vos photos et vidéos sans compression vers votre photothèque.</string>
+  <key>NSPhotoLibraryUsageDescription</key>
+  <string>ProCam Studio affiche et édite vos médias récents ainsi que vos LUTs 3D (.cube).</string>
+</dict>
+</plist>

@@ -1,0 +1,20 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+  <uses-permission android:name="android.permission.CAMERA" />
+  <uses-permission android:name="android.permission.RECORD_AUDIO" />
+  <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+  <uses-permission android:name="android.permission.READ_MEDIA_VIDEO" />
+  <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="28" />
+
+  <uses-feature android:name="android.hardware.camera.any" android:required="true" />
+  <uses-feature android:name="android.hardware.camera.level.full" android:required="false" />
+  <uses-feature android:name="android.hardware.vulkan.version" android:version="0x401000" android:required="false" />
+
+  <application
+    android:label="ProCam Studio"
+    android:requestLegacyExternalStorage="false">
+    <!-- Impeller (Vulkan API 29+ / OpenGLES fallback) activé par défaut -->
+    <meta-data
+      android:name="io.flutter.embedding.android.EnableImpeller"
+      android:value="true" />
+  </application>
+</manifest>
